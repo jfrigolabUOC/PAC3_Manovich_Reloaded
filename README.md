@@ -63,7 +63,7 @@ I d'aquesta idea en surt una cosa que no tenien ni el mapa ni la foto: una nova 
 
 També hi ha diferents modes de joc. En el clàssic et pots moure i explorar tant com vulguis dins del temps que et deixen, però en el mode *No Move, Pan or Zoom* només veus una imatge quieta, i el joc torna a ser gairebé una fotografia, cosa que el fa molt més difícil.
 
-L'últim pas és que GeoGuessr no només es juga, sinó que també es mira. Des del 2023 té un Mundial oficial (Farrant, 2025), i el de 2025, a Copenhaguen, va arribar a 363.415 espectadors simultanis (Lynch, 2025). Per això crec que GeoGuessr demostra que la hibridació no s'acaba mai: un híbrid pot acabar sent la base d'un altre.
+L'últim pas és que GeoGuessr no només es juga, sinó que també es mira. Des del 2023 té un Mundial oficial (Farrant, 2025), i el de 2025, a Copenhaguen, va arribar a 363.415 espectadors simultanis (Lynch, 2025). Per això crec que GeoGuessr demostra que la hibridació no s'acaba mai tal com menciona Manovich, el software no està mai acabat perquè sempre se li poden afegir funcions noves.
 
 ---
 
