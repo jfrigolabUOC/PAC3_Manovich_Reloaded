@@ -114,6 +114,8 @@ Opino que, si Manovich escrivís ara la segona edició, hauria d'ampliar la idea
 
 En aquesta PAC he fet servir Claude (Anthropic, 2026) per a la revisió ortogràfica i gramatical del text, per verificar les dades citades amb les fonts originals i per donar format a les referències bibliogràfiques. La selecció dels casos, l'anàlisi i les opinions són pròpies.
 
+Anthropic. Claude Opus 5.5 [Model de llenguatge extens] [en línia]. 2026. Disponible a: https://claude.ai/share/e51569bc-b973-43d3-bbd7-ba5f1f8d17a0. [Consulta: 11 de desembre de 2026]. Prompt: ajuda per a la PAC3 de Cultura digital (hibridació amb les ulleres de Manovich).
+
 ---
 
 ## Referències
